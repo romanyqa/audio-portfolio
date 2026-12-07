@@ -1,0 +1,64 @@
+{
+  "alignment_lag_ms": 98,
+  "alignment_correlation": 0.6248871353507318,
+  "sources": {
+    "original": {
+      "sha256": "0612f78bfda06e4695dfe73d7728fb00cc9e907e25e21f3d75e7d4349abf1d07",
+      "gain_db": 9.099999999999998,
+      "input_i": "-30.90",
+      "input_tp": "-13.08",
+      "input_lra": "5.10",
+      "input_thresh": "-41.92",
+      "output_i": "-22.77",
+      "output_tp": "-5.43",
+      "output_lra": "3.20",
+      "output_thresh": "-33.56",
+      "normalization_type": "dynamic",
+      "target_offset": "0.97"
+    },
+    "clean": {
+      "sha256": "ab1b3767f3ae154332a71977f61c282dba4883cca94013fd7585ed32e68c3959",
+      "gain_db": 9.149999999999999,
+      "input_i": "-30.95",
+      "input_tp": "-11.62",
+      "input_lra": "5.00",
+      "input_thresh": "-41.50",
+      "output_i": "-22.74",
+      "output_tp": "-3.92",
+      "output_lra": "3.20",
+      "output_thresh": "-33.25",
+      "normalization_type": "dynamic",
+      "target_offset": "0.94"
+    }
+  },
+  "previews": {
+    "original": {
+      "applied_gain_db": 9.36,
+      "trim_start_seconds": 0,
+      "input_i": "-21.80",
+      "input_tp": "-4.05",
+      "input_lra": "5.10",
+      "input_thresh": "-32.82",
+      "output_i": "-22.76",
+      "output_tp": "-5.50",
+      "output_lra": "3.20",
+      "output_thresh": "-33.55",
+      "normalization_type": "dynamic",
+      "target_offset": "0.96"
+    },
+    "clean": {
+      "applied_gain_db": 9.41,
+      "trim_start_seconds": 0.098,
+      "input_i": "-21.81",
+      "input_tp": "-2.47",
+      "input_lra": "5.60",
+      "input_thresh": "-32.42",
+      "output_i": "-22.71",
+      "output_tp": "-3.92",
+      "output_lra": "3.30",
+      "output_thresh": "-33.24",
+      "normalization_type": "dynamic",
+      "target_offset": "0.91"
+    }
+  }
+}
